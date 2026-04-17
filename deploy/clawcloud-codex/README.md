@@ -12,6 +12,8 @@ This deployment keeps CLIProxyAPI in Codex OAuth mode.
 - `ENABLE_REMOTE_MANAGEMENT=true`
 - `WS_AUTH=false`
 - `PORT=8080`
+- `MANAGEMENT_STATIC_PATH=/app/static`
+- `MANAGEMENT_PANEL_URL=https://cpamc.router-for.me/`
 
 ## Persistent storage
 
@@ -20,6 +22,7 @@ Mount a persistent volume to `/data`.
 CLIProxyAPI will use:
 
 - auth-dir: `/data/auth`
+- management static dir: `/app/static`
 
 Your existing Codex OAuth JSON files must be placed inside `/data/auth`.
 
