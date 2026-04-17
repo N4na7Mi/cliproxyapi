@@ -1,0 +1,18 @@
+claude-api-key:
+  - api-key: "YOUR_ANYROUTER_KEY"
+    priority: 0
+    prefix: "anyrouter"
+    base-url: "https://anyrouter.top"
+    proxy-url: ""
+    headers:
+      anthropic-version: "2023-06-01"
+      anthropic-beta: "claude-code-20250219,context-1m-2025-08-07,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,prompt-caching-scope-2026-01-05"
+      anthropic-dangerous-direct-browser-access: "true"
+      x-app: "cli"
+      user-agent: "claude-cli/2.1.90 (external, cli)"
+    models:
+      - name: "claude-opus-4-6"
+        alias: "anyrouter/claude-opus-4-6"
+      - name: "claude-sonnet-4"
+        alias: "anyrouter/claude-sonnet-4"
+    excluded-models: []

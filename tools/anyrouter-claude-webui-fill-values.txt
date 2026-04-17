@@ -1,0 +1,51 @@
+CLIProxyAPI Web UI -> 添加 Claude API 配置
+
+按下面填写：
+
+API密钥
+YOUR_ANYROUTER_KEY
+
+优先级
+0
+
+前缀
+anyrouter
+
+Base URL
+https://anyrouter.top
+
+代理 URL
+留空
+
+Header 1
+名称: anthropic-version
+值: 2023-06-01
+
+Header 2
+名称: anthropic-beta
+值: claude-code-20250219,context-1m-2025-08-07,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,prompt-caching-scope-2026-01-05
+
+Header 3
+名称: anthropic-dangerous-direct-browser-access
+值: true
+
+Header 4
+名称: x-app
+值: cli
+
+Header 5
+名称: user-agent
+值: claude-cli/2.1.90 (external, cli)
+
+自定义模型 1
+模型名称: claude-opus-4-6
+别名: anyrouter/claude-opus-4-6
+
+自定义模型 2
+模型名称: claude-sonnet-4
+别名: anyrouter/claude-sonnet-4
+
+说明
+- 不要手填 authorization
+- 不要手填 content-type
+- Base URL 只写根地址，不要写 /v1/messages

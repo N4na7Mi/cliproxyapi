@@ -1,0 +1,17 @@
+# Paste this block into your CLIProxyAPI config.yaml under the top-level key `claude-api-key:`
+# If `claude-api-key:` already exists, append the list item below into that array.
+
+claude-api-key:
+  - api-key: "YOUR_ANYROUTER_KEY"
+    prefix: "anyrouter"
+    base-url: "https://anyrouter.top"
+    proxy-url: ""
+    headers:
+      x-app: "cli"
+      anthropic-dangerous-direct-browser-access: "true"
+    models:
+      - name: "claude-opus-4-6"
+        alias: "anyrouter/claude-opus-4-6"
+      - name: "claude-sonnet-4"
+        alias: "anyrouter/claude-sonnet-4"
+    excluded-models: []

@@ -1,0 +1,16 @@
+# If your config.yaml already has `claude-api-key:`
+# copy only this list item and append it under that section.
+
+  - api-key: "YOUR_ANYROUTER_KEY"
+    prefix: "anyrouter"
+    base-url: "https://anyrouter.top"
+    proxy-url: ""
+    headers:
+      x-app: "cli"
+      anthropic-dangerous-direct-browser-access: "true"
+    models:
+      - name: "claude-opus-4-6"
+        alias: "anyrouter/claude-opus-4-6"
+      - name: "claude-sonnet-4"
+        alias: "anyrouter/claude-sonnet-4"
+    excluded-models: []
